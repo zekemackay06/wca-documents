@@ -190,8 +190,7 @@ The WCA Delegate must submit the following information when requesting approval 
    8. The organization team must consider whether a registration fee is affordable to those living in the region.
    9. The organization team may implement qualification requirements that competitors must fulfill to register for one event or the competition.
       1. Qualification requirements must be approved by the WCAT. The organization team should contact the WCAT with a proposal for the desired requirements and reasons for their implementation. Organization teams should submit this proposal early in planning to leave time for discussion and revisions.
-      3. Qualification requirements may be based on any previous WCA competition results.
-      2. Qualification requirements must be the same for each potential competitor. 
+      2. Qualification requirements must only be based on WCA competition results and may be based on any previous WCA competition results.
 7. Events
    1. Each event must have a planned number of rounds.
       1. Each round of each event must have a planned format and time limit.
