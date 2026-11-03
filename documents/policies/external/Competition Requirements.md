@@ -81,7 +81,7 @@ The WCA Delegate must submit the following information when requesting approval 
    6. If the competition is named after anyone or anything, they must be persons or things lacking any controversial meaning worldwide.
    7. Names must contain a locational identifier. The short name must contain a part of this locational identifier. These include:
         1. Country, city or administrative division (e.g. state, province, region, district, county, metropolitan area);
-           1. An extra locational identifier may be required if the competition's city name is the same as a much larger city at the discretion of WCAT. (Example: London, Texas, USA versus London, UK) 
+           1. An extra locational identifier may be required if the competition's city name is the same as a much larger city at the discretion of the WCAT. (Example: London, Texas, USA versus London, UK) 
         2. The name of the venue;
         3. A commonly used demonym of the region or its residents;
         4. Words in a local language other than English, French, Portuguese, or Spanish;
@@ -134,25 +134,14 @@ The WCA Delegate must submit the following information when requesting approval 
 4. Organization team
    1. Organization teams can be specific persons and/or organizations.
 5. Competitor limit
-   1. The competitor limit can be on either a "first come first served" basis or based upon qualification results or rankings in the WCA world rankings of a previously announced calendar date.
-      1. Qualification for an event must be based only on results from the same event.
-         1. Exception: a qualification requirement for the entire competition may be having competed in at least one WCA competition.
-         2. Exception: Any success in a blindfolded event may be used as a qualification result for other blindfolded events. 
-      2. Qualification for an event must be based on the official format of the event (average results for “Average of” or “Mean of” events and single results for “Best of” events, as outlined in ([WCA Regulation 9b)](wca{regulations/#9b})))
-         1. Average results must be used for 3x3x3 Fewest Moves regardless of the format that the competition will use.
-         2. Exception: in case of using average/mean results, single results must be used to break ties.
-      3. Qualification for 3x3x3 Multi-Blind must only be based on the number of points achieved in an attempt.
-         1. Ties in 3x3x3 Multi-Blind qualification results may be broken by time and then number of unsolved cubes.
-      4. The qualification result is based on the last day of the competition at which it was achieved.
-      5. Qualification for an event may be based on results after a certain date.
-         1. The time between the start and end date for qualification results must be at least 90 days.
+   1. The competitor limit must be on a "first come, first served" basis for qualified competitors.
    2. If the competitor limit for a competition or an event is reached before the competition, the organization team must not approve any additional registrations for the competition or the event.
        1. If on-site registration was advertised and the competitor limit was reached when registration closed, on-site registrations must not be accepted.
    3. The competitor limit is per competition or per event. Per day competitor limits are not allowed.
       1. Exception: for 3x3x3 Fewest Moves simultaneous competitions, the competitor limit is per location.
    4. The competitor limit is not greater than half the maximum number of people allowed at public gatherings in the competition venue such that each competitor is able to bring 1 guest into the venue.
       1. If such a maximum number is not available, the best estimate from a Delegate may be used.
-   5. The WCA Competition Announcement Team will review the competitor limit and/or qualification results or rankings to ensure that they are utilized properly.
+   5. The WCA Competition Announcement Team will review any competitor limit to ensure that it is appropriate.
       1. The WCA Competition Announcement Team, together with the Senior Delegate, may set a minimum competitor limit per region and event list.
          1. Where a minimum limit is used for series, the total of competitors across all competitions in the series is considered.
       2. Competitions with a low expected competitor turnout may be rejected at the discretion of the Senior Delegate for the region.
@@ -175,7 +164,7 @@ The WCA Delegate must submit the following information when requesting approval 
          2. The competition's WCA Delegate(s) and/or members of the organization team may register for the competition prior to the first registration period.
             1. The number of WCA Delegates and members of the organization team registered for the competition prior to the first registration period must not exceed 20% of the competitor limit.
       2. Additional registration periods may be added.
-         1. These registration periods should begin at least 24 hours after being actioned by WCAT but may begin earlier at WCAT discretion.
+         1. These registration periods should begin at least 24 hours after being actioned by the WCAT but may begin earlier at the WCAT's discretion.
       3. Different registration periods may have different registration requirements (e.g. restricting which events a competitor can register for).
    3. The registration requirements must include the procedure for completing a valid registration.
    4. The registration requirements may include the deadline for adding registered events for competitors with completed registrations.
@@ -194,11 +183,15 @@ The WCA Delegate must submit the following information when requesting approval 
       1. A full refund may deduct any necessary transaction fees from the registration fee.
       2. There must be a deadline after which refunds are not issued.
          1. This deadline should be the same as the deadline to add registered events except if the deadline to add registered events is during the competition.
-      3. Under force majeure, a full refund of their registration fee may be issued beyond the deadline at the organization team's discretion.
+      3. In compelling and compassionate circumstances, a full refund of their registration fee may be issued beyond the deadline at the organization team's discretion.
       4. Competitors who cancel their registration while on the waiting list must be given a full refund of their registration fee.
       5. Competitors who are still on the waiting list at the deadline for accepting competitors from the waiting list should be given a full refund of their registration fee.
    7. Different locations for multi-location competitions may have different registration requirements (e.g. competitor limit).
    8. The organization team must consider whether a registration fee is affordable to those living in the region.
+   9. The organization team may implement qualification requirements that competitors must fulfill to register for one event or the competition.
+      1. Qualification requirements must be approved by the WCAT. The organization team should contact the WCAT with a proposal for the desired requirements and reasons for their implementation. Organization teams should submit this proposal early in planning to leave time for discussion and revisions.
+      3. Qualification requirements may be based on any previous WCA competition results.
+      2. Qualification requirements must be the same for each potential competitor. 
 7. Events
    1. Each event must have a planned number of rounds.
       1. Each round of each event must have a planned format and time limit.
