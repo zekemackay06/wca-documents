@@ -62,40 +62,16 @@ If WCA Regulations are not correctly observed during a competition, results may 
 The WCA Delegate must submit the following information when requesting approval of a competition:
 
 1. Competition name, short name, and ID
-   1. The name must not be too general. It should be related in some way to the competition itself, such as:
-      1. The location of the competition
-      2. The competition venue
-      3. The season or date of the competition
-      4. The events of the competition
-      5. The convention the competition is a part of
-      6. A local cultural reference
-      7. A sponsor of the competition
-   2. Capitalization of the competition name must be appropriate. The first letter of each word in the competition’s name must be capitalized and subsequent letters within words should be lowercase, except articles and prepositions, which should be always lowercase. Acronyms should be capitalized.
-      1. Exception: The first letter of a word may be left lowercase if it is formatted as such in the name of a company or venue.
-      2. Each word in the name should be separated by a space unless CamelCasing is appropriate.
-   3. The name must end with the year of the first day of the competition.
-   4. The competition name must be in Roman-readable letters and may only contain characters from A-Z, a-z, 0-9, or similar characters.
-      1. Only the following special characters are permitted: Apostrophe (‘), period (.), colon (:), hyphen (-), and ampersand (&).
-      2. Numbers may not be used in place of a word.
-   5. The competition name must be 50 characters or less, including whitespaces.
-   6. If the competition is named after anyone or anything, they must be persons or things lacking any controversial meaning worldwide.
-   7. Names must contain a locational identifier. The short name must contain a part of this locational identifier. These include:
-        1. Country, city or administrative division (e.g. state, province, region, district, county, metropolitan area);
-           1. An extra locational identifier may be required if the competition's city name is the same as a much larger city at the discretion of the WCAT. (Example: London, Texas, USA versus London, UK) 
-        2. The name of the venue;
-        3. A commonly used demonym of the region or its residents;
-        4. Words in a local language other than English, French, Portuguese, or Spanish;
-        5. Other locational identifiers may be accepted at the discretion of the WCAT.
-   8. Competitions may not be named after a living cuber, member of the organization team, or any competition volunteers, including pseudonyms or online tags of such people.
-   9. Names must not contain possibly offensive parts or memes.
-   10. The name cannot contain website domains or anything susceptible to be interpreted as a link, hashtag or in general an electronic identifier.
-   11. The name cannot contain any trademarks unless the organization team is formally authorized, in writing, to use such names.
-   12. Names should not contain any unnecessary words (e.g. "Competition", "Comp").
-   13. The competition short name and ID must resemble the competition name.
-       1. The competition short name and ID should only be modified if the competition name is too long (more than 32 characters).
-       2. The competition ID should be the same as the short name without spaces.
-          1. Exception: groups of competitions may have modified short names and IDs to ensure consistency with past and future competitions.
-       3. The competition short name must contain a locational identifier.
+   1. The competition name is displayed on the WCA competition page. The competition short name is used in most references to the competition on the WCA website (e.g. rankings and upcoming competition pages). The competition ID is used in the link to the WCA competition page.
+      1. The competition name must be 50 characters or less. The competition short name and ID must be 32 characters or less.
+      2. The competition short name should be the same as the name if the name is at most 32 characters. The competition short name may be changed to be consistent with other associated competitions.
+      3. The competition ID should be the same as the short name without whitespace and special characters. The competition ID may be changed to be consistent with other associated competitions.
+   2. The competition name and short name must only use the extended Latin alphabet, single whitespaces, digits, and the following special characters: Apostrophe (‘), period (.), colon (:), hyphen (-), and ampersand (&). The competition ID must only use the simple Latin alphabet and digits.
+   3. Capitalization of the competition name, short name, and ID must be appropriate. The first letter of each word in the competition name must be capitalized and subsequent letters within words should be lowercase, except articles and prepositions, which should be always lowercase. Acronyms should be capitalized.
+   4. The competition name, short name, and ID must end with the year of the first day of the competition.
+   5. The competition name must not contain components that could be reasonably construed as controversial, memes, or referencing a living person.
+   6. The competition name must not contain any trademarks unless the use is formally authorized by the trademark holder.
+   7. The competition name must distinguish itself from all entries in the Reserved Competition Names List.
 2. Location(s)
    1. A location consists of the country, city, and venue.
    2. The location should also include subregions of the country that are common to include with addresses (e.g. the state a U.S. city is located in).
