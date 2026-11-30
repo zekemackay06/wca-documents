@@ -67,9 +67,9 @@ The WCA Delegate must submit the following information when requesting approval 
       2. The competition short name should be the same as the name if the name is at most 32 characters. The competition short name may be changed to be consistent with other associated competitions.
       3. The competition ID should be the same as the short name without whitespace and special characters. The competition ID may be changed to be consistent with other associated competitions.
    2. The competition name and short name must only use the extended Latin alphabet, single whitespaces, digits, and the following special characters: Apostrophe (‘), period (.), colon (:), hyphen (-), and ampersand (&). The competition ID must only use the simple Latin alphabet and digits.
-   3. Capitalization of the competition name, short name, and ID must be appropriate. The first letter of each word in the competition name must be capitalized and subsequent letters within words should be lowercase, except articles and prepositions, which should be always lowercase. Acronyms should be capitalized.
+   3. Capitalization of the competition name, short name, and ID must be appropriate. The first letter of each word in the competition name should be capitalized and subsequent letters within words should be lowercase, except articles and prepositions, which should be always lowercase. Acronyms should be capitalized.
    4. The competition name, short name, and ID must end with the year of the first day of the competition.
-   5. The competition name must not contain components that could be reasonably construed as controversial, memes, or referencing a living person.
+   5. The competition name must not contain components that could be reasonably construed as controversial, unprofessional, or referencing a living person.
    6. The competition name must not contain any trademarks unless the use is formally authorized by the trademark holder.
    7. The competition name must distinguish itself from all entries in the Reserved Competition Names List.
 2. Location(s)
